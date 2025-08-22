@@ -1,0 +1,107 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Clinical Note Generator</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        label {
+            display: block;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+        button {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            background-color: #007BFF;
+            color: white;
+            font-size: 16px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .note-box {
+            margin-top: 30px;
+            white-space: pre-wrap;
+            background-color: #f1f3f5;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+        .btns {
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+{% extends 'base.html' %}
+{% block title %}Contact{% endblock %}
+{% block content %}
+<div class="container">
+    <h1>Clinical Note Questions Tamplate</h1>
+
+    {% if not answers %}
+        <form method="post">
+            {% for q in questions %}
+                <label>{{ q }}</label>
+                <input type="text" name="answer_{{ loop.index0 }}" required>
+            {% endfor %}
+            <div class="btns">
+                <button type="submit">Generate Clinical Note</button>
+            </div>
+        </form>
+    {% else %}
+        <div class="note-box" id="note">{{ note }}</div>
+        <div class="btns">
+            <button onclick="copyNote()">Copy</button>
+            <form method="post" action="/download" style="display:inline;">
+                {% for a in answers %}
+                    <input type="hidden" name="answers" value="{{ a }}">
+                {% endfor %}
+                <button type="submit">Download PDF</button>
+            </form>
+        </div>
+    {% endif %}
+</div>
+
+<script>
+    function copyNote() {
+        const text = document.getElementById("note").innerText;
+        navigator.clipboard.writeText(text).then(() => {
+            alert("Note copied to clipboard!");
+        });
+    }
+</script>
+{% endblock %}
+</body>
+</html>

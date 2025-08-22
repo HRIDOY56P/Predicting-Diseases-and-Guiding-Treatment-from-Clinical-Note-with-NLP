@@ -1,0 +1,187 @@
+disease_name,MeaningfullDiseaseName,description,medicines,medicine group name,specialists,Pathology test
+Peptic Ulcer Disease,Gastric Ulcer ? Refers to stomach ulcers,"A sore that develops on the lining of the esophagus, stomach, or small intestine.    Peptic Ulcer Disease (PUD) is a condition where painful sores form in the lining of the stomach or small intestine. These ulcers develop when stomach acid damages the protective mucus layer, often due to an H. pylori infection or long-term use of painkillers like aspirin or ibuprofen. Common symptoms include a burning stomach pain, bloating, nausea, and sometimes dark stools if bleeding occurs. If untreated, ulcers can cause serious problems like internal bleeding or a hole in the stomach wall. Treatment usually involves antibiotics (for H. pylori), acid-reducing medicines, and avoiding irritants like smoking or alcohol. Most ulcers heal with proper care, but ignoring symptoms can lead to complications.","Omeprazole, Pantoprazole, Ranitidine, Esomeprazole, Amoxicillin"," Antibiotics (for H. pylori) , Proton Pump Inhibitors (PPIs) ,  H2-Receptor Blockers ,  Antacids ,  Sucralfate , Bismuth Subsalicylate ,  Prostaglandin Analogue .
+
+","Gastroenterologist, General Physician, Internal Medicine Specialist","Urea Breath Test (UBT) (for H. pylori) ,
+
+Stool Antigen Test (for H. pylori) ,
+
+Serology (Blood Antibody Test) (for H. pylori) ,
+
+Endoscopy with Biopsy (gold standard) ,
+
+Rapid Urease Test (RUT) (during endoscopy)"
+Type 2 Diabetes Mellitus,(Diabetes) ? General term for both Type 1 & 2,"A chronic condition that affects the way the body processes blood sugar (glucose).  Type 2 Diabetes Mellitus (T2DM) is a chronic metabolic disorder where the body cannot properly use insulin (a hormone that regulates blood sugar) or doesn?t produce enough of it. This leads to high blood glucose (sugar) levels, which, over time, can damage organs like the heart, kidneys, eyes, and nerves. Unlike Type 1 Diabetes (where the body attacks insulin-producing cells), Type 2 is often linked to lifestyle factors like obesity, poor diet, and lack of exercise, though genetics also play a role. Common symptoms include frequent urination, excessive thirst, fatigue, blurred vision, and slow-healing wounds. Many people with T2DM can manage it through healthy eating, regular physical activity, and medications like insulin or oral hypoglycemic drugs. If uncontrolled, it raises risks of heart disease, stroke, and other serious complications. Early diagnosis and lifestyle changes are key to preventing long-term harm.  ","Metformin, Glipizide, Insulin, Sitagliptin, Canagliflozin","Biguanides , Sulfonylureas ,
+DPP-4 Inhibitors , SGLT2 Inhibitors ,  GLP-1 Receptor Agonists , Thiazolidinediones , Insulin Therapy , Alpha-Glucosidase Inhibitors  .","Endocrinologist, Diabetologist, Nutritionist","Fasting Plasma Glucose (FPG) ,
+
+Oral Glucose Tolerance Test (OGTT) ,
+
+HbA1c (Glycated Hemoglobin) ,
+
+Random Blood Glucose Test "
+Acute Myocardial Infarction,Acute Myocardial Infarction (Heart Attack) ,"A medical emergency where the blood flow to the heart is blocked.  Acute Myocardial Infarction (AMI), commonly known as a heart attack , occurs when blood flow to a part of the heart is suddenly blocked, usually by a blood clot in a coronary artery. This blockage prevents oxygen-rich blood from reaching the heart muscle, causing the affected tissue to start dying within minutes. The most common cause is atherosclerosis (buildup of fatty plaques in arteries), which can rupture and trigger clot formation. Symptoms often include crushing chest pain (often radiating to the left arm, jaw, or back),  shortness of breath , cold sweats , nausea, and dizziness. Some people, especially women or diabetics, may experience atypical symptoms like fatigue or indigestion. Immediate medical care is critical to restore blood flow (via medications like clot-busters or procedures like angioplasty) and prevent permanent heart damage or death. Risk factors include smoking, high blood pressure, diabetes, obesity, and a sedentary lifestyle. Early intervention saves lives, so recognizing symptoms and calling emergency services is vital.  
+
+*(Simple, comprehensive, and patient-friendly explanation.)*","Aspirin, Clopidogrel, Statins, Beta Blockers, ACE Inhibitors","Emergency Treatment:
+1. Antiplatelets  
+2. Anticoagulants  
+3. Thrombolytics  
+4. Analgesics  
+
+Long-Term Management:
+5. Beta-Blockers
+6. ACE Inhibitors  
+7. Angiotensin II Receptor Blockers (ARBs)
+8. Statins
+9. Nitrates  ","Cardiologist, Emergency Medicine Specialist","Troponin-I/Troponin-T (Cardiac biomarkers - gold standard) ,
+
+CK-MB (Creatine Kinase-MB) ,
+
+Myoglobin (Early marker) ,
+
+Electrocardiogram (ECG/EKG) ,
+
+Echocardiography"
+Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,"A group of lung diseases that block airflow and make breathing difficult. Chronic Obstructive Pulmonary Disease (COPD) is a progressive lung disease that makes it hard to breathe due to damaged airways and inflamed lung tissue. It is primarily caused by long-term exposure to lung irritants like cigarette smoke, air pollution, or chemical fumes. The two main conditions under COPD are:
+
+Chronic Bronchitis (inflamed, mucus-clogged airways causing persistent cough)
+Emphysema (damaged air sacs in the lungs, reducing oxygen absorption).
+
+Symptoms include shortness of breath (especially during physical activity), chronic cough (often with mucus), wheezing, and frequent respiratory infections. COPD worsens over time and can lead to complications like heart disease or respiratory failure. While there’s no cure, treatments like bronchodilators, steroids, oxygen therapy, and lifestyle changes (e.g., quitting smoking) can slow progression and improve quality of life. Early diagnosis through spirometry (lung function test) is crucial for better management.","Tiotropium, Albuterol, Ipratropium, Fluticasone, Salmeterol","Bronchodilators
+
+Short-acting beta agonists (SABA) ,
+
+Long-acting beta agonists (LABA) ,
+
+Anticholinergics (SAMA/LAMA) ,
+
+Corticosteroids (ICS) ,
+Combination inhalers (LABA+ICS, LAMA+LABA) ,
+
+Phosphodiesterase-4 inhibitors ,
+
+Mucolytics ,
+
+Antibiotics (for acute exacerbations) ,
+
+Oxygen therapy ,
+
+Vaccines (Pneumococcal, Influenza) ,","Pulmonologist, General Physician, Respiratory Therapist","Spirometry (with post-bronchodilator test) , 
+
+Arterial Blood Gas (ABG) analysis ,
+
+Chest X-ray ,
+
+High-Resolution CT Thorax "
+Cerebrovascular Accident (Stroke),"Stroke , Brain Attack","A condition caused by the interruption of blood flow to the brain. Cerebrovascular Accident (CVA), commonly called a stroke , occurs when blood flow to part of the brain is suddenly interrupted, either by a blocked artery (ischemic stroke) or a ruptured blood vessel (hemorrhagic stroke). Without oxygen and nutrients, brain cells begin to die within minutes, leading to potential permanent brain damage or death. Symptoms appear suddenly and may include:  
+- Numbness/weakness on one side of the body (face, arm, or leg)  
+- Confusion, trouble speaking or understanding speech  
+- Severe headache (""worst headache of life"" in hemorrhagic stroke)  
+- Vision problems, dizziness, or loss of balance  
+Risk factors  include high blood pressure, smoking, diabetes, obesity, and atrial fibrillation. Time is critical immediate treatment (like clot-busting drugs or surgery) can save lives and reduce disability. Rehabilitation (physiotherapy, speech therapy) helps recovery, but prevention through healthy lifestyle and managing underlying conditions is key.  ","Alteplase, Aspirin, Clopidogrel, Warfarin, Atorvastatin","For Ischemic Stroke:
+Thrombolytics (e.g., Alteplase) ,
+Antiplatelets (e.g., Aspirin, Clopidogrel) , 
+Anticoagulants (e.g., Heparin, Warfarin) , 
+Statins
+For Hemorrhagic Stroke:
+Antihypertensives , 
+Osmotic diuretics (e.g., Mannitol) ,
+Calcium channel blockers (for vasospasm)
+
+Supportive/Symptomatic:
+Neuroprotectants , Analgesics ,
+Anticonvulsants","Neurologist, Rehabilitation Specialist, Neurosurgeon","CT Scan (Non-contrast) , MRI (DWI sequence) ,
+ CT Angiography , Carotid Doppler Ultrasound  , Complete Blood Count (CBC) ,
+Coagulation Profile (PT/INR, aPTT) , Serum Electrolytes , Blood Glucose , Lipid Profile , Cardiac Enzymes (Troponin) , Echocardiography"
+Deep Vein Thrombosis,Blood clot in leg veins,"A blood clot forms in a deep vein, usually in the legs. Deep Vein Thrombosis (DVT) is a serious condition where a blood clot forms in one or more deep veins, typically in the legs. This happens when blood flow slows down, often due to prolonged immobility (like long flights or bed rest), injury, or medical conditions that increase clotting risk. The clot can block blood flow, causing pain, swelling, warmth, and redness in the affected limb. The biggest danger is if the clot breaks loose and travels to the lungs, causing a life-threatening pulmonary embolism (PE) (sudden shortness of breath, chest pain, or coughing up blood). Risk factors include surgery, obesity, pregnancy, smoking, or genetic clotting disorders. Treatment involves blood thinners (anticoagulants) to prevent clot growth or embolism. Early diagnosis (via ultrasound or D-dimer test) and movement (like walking or leg exercises) can save lives. Compression stockings and staying active help prevent DVT, especially during long periods of sitting.","Warfarin, Heparin, Apixaban, Dabigatran, Rivaroxaban","Anticoagulants (Blood Thinners) , Thrombolytics , 
+Compression Therapy (Medical-grade stockings) ,
+Analgesics ","Hematologist, Vascular Surgeon, Cardiologist","D-Dimer Blood Test (Initial screening) ,
+Doppler Ultrasound ,
+Venography  ,
+Complete Blood Count (CBC) , Coagulation Profile (PT/INR, aPTT) ,
+Thrombophilia Screening (For recurrent clots) ."
+Chronic Kidney Disease,Kidney weakness,"The gradual loss of kidney function over time. Chronic Kidney Disease (CKD) is a long-term condition where the kidneys gradually lose their ability to filter waste and excess fluids from the blood. This happens over months or years, often due to uncontrolled diabetes, high blood pressure, or recurrent kidney infections. As kidney function declines, toxins build up in the body, leading to symptoms like fatigue, swelling (edema) in legs, frequent urination (especially at night), nausea, and shortness of breath. CKD progresses through stages (1–5), with stage 5 being kidney failure (requiring dialysis or transplant). Early stages often have no symptoms, making regular check-ups crucial for those at risk. Treatment focuses on slowing progression (through blood pressure control, diet changes) and managing complications (like anemia or bone weakness). Avoiding NSAIDs, reducing salt/protein intake, and controlling blood sugar are key to protecting kidney health.","Erythropoietin, Phosphate Binders, ACE Inhibitors, Diuretics, Calcitriol","Blood Pressure Control:
+ACE Inhibitors , ARBs , 
+ Diabetes Management:
+SGLT2 Inhibitors , GLP-1 Receptor Agonists ,
+Symptom/Complication Management:
+Diuretics , Erythropoiesis-Stimulating Agents (ESAs) ,
+Phosphate Binders , Vitamin D Analogs (e.g., Calcitriol)","Nephrologist, Dietitian, Internal Medicine Specialist","Serum Creatinine (Calculates eGFR for staging) ,
+Blood Urea Nitrogen (BUN) , Urinalysis (Detects proteinuria/hematuria) ,
+Albumin-to-Creatinine Ratio (UACR) , Complete Blood Count (CBC)"
+Community-Acquired Pneumonia,"Bacterial Niumonia , Viral Niumonia, ","A lung infection acquired outside of a hospital setting. Community-Acquired Pneumonia (CAP) is a sudden lung infection that occurs in people outside of hospitals or healthcare facilities. It happens when bacteria (like Streptococcus pneumoniae), viruses (such as influenza), or other germs invade the lungs, causing the air sacs to fill with fluid or pus. This leads to cough (often with yellow/green mucus), fever, chills, shortness of breath, and sometimes chest pain that worsens with breathing. CAP ranges from mild (treatable at home) to severe (requiring hospitalization). Older adults, young children, smokers, and people with weak immune systems are at higher risk. Diagnosis involves listening to the lungs, chest X-rays, or blood tests. Treatment depends on the cause—antibiotics for bacterial pneumonia, rest and fluids for viral cases. Vaccines (like pneumococcal or flu shots) and good hygiene (handwashing) help prevent it. Early treatment is key to avoid complications like lung abscesses or sepsis.","Amoxicillin, Azithromycin, Clarithromycin, Ceftriaxone, Levofloxacin","Beta-lactams  , Macrolides ,Fluoroquinolones ,Neuraminidase Inhibitors , Antipyretics , Bronchodilators , Mucolytics .","Pulmonologist, Infectious Disease Specialist, General Physician","Chest X-ray , Complete Blood Count (CBC) ,
+C-reactive Protein (CRP) / Procalcitonin"
+Septic Shock,Life-threatening low BP.,"A severe infection leading to dangerously low blood pressure. Septic shock is a life-threatening medical emergency that occurs when a severe infection (like pneumonia, urinary tract infection, or sepsis) triggers an extreme immune response, causing dangerously low blood pressure and organ failure. When bacteria or other germs enter the bloodstream, the body overreacts—leading to widespread inflammation, leaky blood vessels, and poor blood flow to vital organs (like the heart, brain, and kidneys).
+Symptoms include:
+High fever or very low body temperature
+Rapid heartbeat and breathing
+Confusion or dizziness
+Cold, clammy skin (sign of poor circulation)
+Severely low blood pressure (not improving with fluids)
+
+Without immediate ICU treatment (IV antibiotics, fluids, and medications to stabilize blood pressure), septic shock can be fatal. It’s most dangerous for the elderly, young children, or those with weak immune systems. Early recognition is critical—delayed care increases the risk of death. Prevention focuses on treating infections early, proper wound care, and vaccines (e.g., against pneumococcal or flu).","Norepinephrine, Vancomycin, Meropenem, Hydrocortisone, Dopamine","Vasopressors , Broad-Spectrum IV Antibiotics , Analgesics-Sedatives ,
+Antipyretics ","Intensivist, Infectious Disease Specialist, Emergency Medicine Specialist","Blood Cultures (2 sets, aerobic/anaerobic) ,
+Complete Blood Count (CBC) (WBC, platelets) ,
+Lactate Level (Key marker of tissue hypoxia) ,
+Procalcitonin & CRP (Infection severity markers)"
+Rheumatoid Arthritis,Joint pain,"An autoimmune disorder causing inflammation in joints. Rheumatoid Arthritis (RA) is a chronic autoimmune disease where the body's immune system mistakenly attacks healthy joints, causing painful swelling, stiffness, and eventual damage to bones and cartilage. Unlike wear-and-tear arthritis (osteoarthritis), RA typically affects small joints first (like fingers and toes) symmetrically (both sides of the body) and can lead to deformities if untreated. Common symptoms include morning stiffness lasting hours, warm, swollen joints, fatigue, and sometimes fever. Over time, inflammation can spread to organs (e.g., heart, lungs, or eyes). The exact cause is unknown, but genetics, smoking, and hormonal factors play a role. Early diagnosis (via blood tests like RF/anti-CCP and imaging) is crucial to slow progression with DMARDs (disease-modifying drugs like methotrexate) or biologics. Without treatment, RA can disable joints, but proper care helps manage pain and preserve mobility.","Methotrexate, Sulfasalazine, Hydroxychloroquine, Adalimumab, Etanercept","Conventional DMARDs ,
+Biologic DMARDs , Targeted Synthetic DMARDs , NSAIDs ,
+Corticosteroids","Rheumatologist, Orthopedic Specialist, Physical Therapist","Rheumatoid Factor (RF) ,
+Anti-CCP Antibodies ,
+ESR (Erythrocyte Sedimentation Rate) ,
+CRP (C-Reactive Protein) , Complete Blood Count (CBC) "
+Congestive Heart Failure,Heart weakness,"A chronic condition where the heart doesn't pump blood effectively. Congestive Heart Failure (CHF) is a chronic condition where the heart becomes too weak or stiff to pump blood effectively, causing fluid to ""back up"" into the lungs, legs, and other organs. This happens when the heart muscle is damaged by conditions like coronary artery disease, high blood pressure, or previous heart attacks. As the heart struggles to meet the body's needs, symptoms like shortness of breath (especially when lying down), swelling in ankles/legs (edema), fatigue, and rapid weight gain (from fluid retention) develop. CHF worsens over time but can be managed with medications (like diuretics to reduce fluid, beta-blockers to ease heart strain), lifestyle changes (low-salt diet, exercise), and sometimes devices (pacemakers) or surgery. Without treatment, it can lead to kidney or liver damage. Early diagnosis (via echocardiogram, blood tests like BNP) and careful monitoring help improve quality of life and longevity.","ACE Inhibitors, Beta Blockers, Diuretics, Spironolactone, Digoxin","ACE Inhibitors  / ARBs , 
+Beta-Blockers , 
+Mineralocorticoid Receptor Antagonists , Diuretics , Digoxin .","Cardiologist, General Physician, Cardiac Surgeon","BNP (B-type Natriuretic Peptide) or NT-proBNP ,
+Complete Blood Count (CBC) ,
+Electrolytes , Renal Function Tests ,
+Liver Function Tests "
+Pulmonary Embolism,Clot in lungs or Sudden breathlessnes,"A blockage in one of the pulmonary arteries in the lungs. Pulmonary Embolism (PE) is a life-threatening condition where one or more blood clots (usually from the legs) travel to the lungs, blocking blood flow. This sudden blockage strains the heart, reduces oxygen levels, and can damage lung tissue. It often starts as deep vein thrombosis (DVT)—a clot in the legs that breaks loose. Symptoms include sudden shortness of breath, sharp chest pain (worse with breathing), coughing (sometimes with blood), rapid heartbeat, and dizziness/fainting. Severe cases can cause collapse or death. Risk factors include prolonged immobility (e.g., long flights), surgery, obesity, smoking, or genetic clotting disorders. Immediate treatment with blood thinners (anticoagulants) or clot-busting drugs is crucial. Prevention includes movement during travel, compression stockings, and managing underlying risks. Ignoring symptoms can be fatal—quick action saves lives.","Heparin, Warfarin, Alteplase, Rivaroxaban, Dabigatran","Direct Oral Anticoagulants (DOACs) ,
+Low Molecular Weight Heparin (LMWH) ,
+Vitamin K Antagonists , Thrombolytics .","Pulmonologist, Hematologist, Emergency Medicine Specialist","D-Dimer Blood Test ,
+CT Pulmonary Angiography (CTPA) , 
+Ventilation-Perfusion (V/Q) Scan "
+Sepsis,"blood infection ,  germ-induced fever","A life-threatening organ dysfunction caused by a dysregulated immune response to infection. Sepsis is a life-threatening medical emergency where the body's extreme response to an infection (like pneumonia, UTI, or wound infection) triggers widespread inflammation, damaging its own tissues and organs. When germs enter the bloodstream, the immune system overreacts—causing fever, rapid heartbeat, confusion, and dangerously low blood pressure (septic shock). Without prompt treatment, sepsis can lead to organ failure (kidneys, lungs, heart) or death. It’s especially dangerous for infants, the elderly, or those with weak immunity. Early symptoms (like high fever, chills, or extreme weakness) are often mistaken for common infections. Treatment requires IV antibiotics, fluids, and ICU care to stabilize blood pressure and oxygen levels. Prevention focuses on vaccinating against infections, proper wound care, and seeking immediate help for persistent high fevers. Remember: ""Time saves lives""—delayed action worsens survival chances.","Vancomycin, Meropenem, Piperacillin-Tazobactam, Cefepime, Dopamine","Broad-Spectrum IV Antibiotics ,
+Vasopressors  ,
+IV Crystalloids ","Infectious Disease Specialist, Intensivist, Emergency Medicine Specialist","Blood Cultures (2 sets, aerobic/anaerobic) ,
+Complete Blood Count (CBC) (WBC, platelets) ,
+Lactate Level (Tissue hypoxia marker),
+Procalcitonin & CRP ."
+Liver Cirrhosis,"Liver damage , Fluid in abdomen","A late-stage liver disease caused by liver scarring and damage. Liver Cirrhosis is a late-stage liver disease where healthy liver tissue is permanently replaced by scar tissue (fibrosis), severely impairing the liver’s ability to function. This scarring develops over years due to chronic damage from conditions like hepatitis B/C, excessive alcohol use, fatty liver disease (NAFLD/NASH), or genetic disorders. As the liver struggles to detoxify blood, produce proteins, and regulate metabolism, symptoms emerge: fatigue, jaundice (yellow skin/eyes), swollen abdomen (ascites), easy bruising, and confusion (hepatic encephalopathy). Cirrhosis is irreversible, but early intervention can slow progression. Treatment focuses on addressing the cause (e.g., antivirals for hepatitis, alcohol cessation), managing complications (diuretics for fluid buildup, lactulose for brain fog), and preventing further damage. Severe cases may require a liver transplant. Ignoring it can lead to liver failure or cancer. Regular monitoring (blood tests, imaging) and lifestyle changes are crucial for survival.","Spironolactone, Furosemide, Lactulose, Nadolol, Rifaximin","Antivirals ,
+Alcohol Cessation Drugs , Albumin Infusions , 
+Vitamin K  ,
+Zinc Supplements .","Hepatologist, Gastroenterologist, Nutritionist","Liver Function Tests (LFTs) (ALT, AST, Bilirubin, Albumin) ,
+Complete Blood Count (CBC) (Anemia, low platelets) ,
+Coagulation Profile ,
+Viral Hepatitis Serology (HBsAg, Anti-HCV) ."
+Acute Renal Failure,"Acute Kidney Failure ,Kidney stoppage , Reduced urination","A sudden loss of kidney function. Acute Renal Failure (ARF), now more commonly called Acute Kidney Injury (AKI), is a sudden and often reversible loss of kidney function that develops over hours to days. This condition occurs when the kidneys can no longer effectively filter waste and excess fluids from the blood, leading to a dangerous buildup of toxins in the body. Causes include severe dehydration, infections, blood loss, kidney damage from medications (e.g., NSAIDs), or blockages (e.g., kidney stones). Symptoms may include reduced urine output, swelling in legs/face, fatigue, confusion, nausea, or shortness of breath (from fluid overload). ARF is a medical emergency—delayed treatment can lead to permanent kidney damage or life-threatening electrolyte imbalances. Diagnosis involves blood tests (creatinine, BUN), urine tests, and imaging (ultrasound). Treatment focuses on addressing the underlying cause (e.g., IV fluids, stopping harmful drugs), dialysis (in severe cases), and close monitoring. With prompt care, many patients recover full kidney function.","Diuretics, Dopamine, Calcium Gluconate, Sodium Bicarbonate, Epoetin","V Fluids  , Diuretics ,
+Electrolyte Management ,","Nephrologist, Critical Care Specialist, Internal Medicine Specialist","Serum Creatinine , Blood Urea Nitrogen (BUN) ,
+Electrolytes (Potassium, Sodium, Calcium) ,
+Arterial Blood Gas (ABG) , Urinalysis (Sediment, casts, protein) ,
+Urine Electrolytes ."
+Urinary Tract Infection,burning urine,"An infection in any part of the urinary system. Urinary Tract Infection (UTI) is a common bacterial infection that affects any part of the urinary system, including the kidneys, bladder, ureters, or urethra. Most UTIs occur when bacteria (often E. coli) enter the urethra and multiply in the bladder, causing inflammation. Symptoms include a burning sensation during urination, frequent and urgent need to urinate, cloudy or bloody urine, and pelvic pain (in women). If the infection spreads to the kidneys (pyelonephritis), it can cause fever, back pain, nausea, and chills, requiring immediate medical attention. UTIs are more common in women due to their shorter urethra, but men, elderly individuals, and those with conditions like diabetes or kidney stones are also at risk. Treatment typically involves antibiotics, increased fluid intake, and pain relievers. Left untreated, UTIs can lead to kidney damage or sepsis. Preventive measures include good hygiene, staying hydrated, and urinating after intercourse.","Nitrofurantoin, Ciprofloxacin, Amoxicillin-Clavulanate, Trimethoprim-Sulfamethoxazole, Cephalexin","Nitrofurantoin , Trimethoprim-Sulfamethoxazole (TMP-SMX) ,
+Fosfomycin , Phenazopyridine","Urologist, General Physician, Infectious Disease Specialist","Urinalysis (Dipstick for leukocytes, nitrites, blood) ,
+Urine Culture & Sensitivity ."
+Hypertension, High Blood Pressure,"A condition in which the force of the blood against the artery walls is too high. Hypertension, commonly known as high blood pressure, is a chronic condition where the force of blood against artery walls is consistently too high, putting extra strain on the heart and blood vessels. Often called the ""silent killer"", it typically has no obvious symptoms but silently damages organs over time, increasing risks of heart attacks, strokes, kidney disease, and vision loss. It develops due to factors like genetics, obesity, excessive salt intake, stress, smoking, or lack of exercise. While normal blood pressure is around 120/80 mmHg, hypertension is diagnosed when readings consistently exceed 140/90 mmHg. Management includes lifestyle changes (healthy diet, exercise, stress reduction) and medications (like ACE inhibitors or diuretics). Regular monitoring is crucial, as uncontrolled hypertension can lead to life-threatening complications. The good news? It’s preventable and manageable with early action and consistent care.","Lisinopril, Amlodipine, Losartan, Hydrochlorothiazide, Metoprolol","ACE Inhibitors , 
+Angiotensin II Receptor Blockers (ARBs)  ,
+Calcium Channel Blockers , Thiazide Diuretics .","Cardiologist, General Physician, Nephrologist","Blood Pressure Measurement  ,
+Complete Blood Count (CBC) ,
+Serum Electrolytes (Sodium, Potassium), Renal Function Tests (Creatinine, eGFR). "
+Asthma,Hapani,"A condition in which the airways narrow and swell, causing difficulty in breathing. Asthma is a chronic lung disease where the airways become inflamed, narrow, and produce extra mucus, making breathing difficult. This happens when the airways overreact to triggers like allergens (pollen, dust mites), cold air, exercise, smoke, or stress, causing wheezing (a whistling sound when breathing), coughing (often worse at night), chest tightness, and shortness of breath. Symptoms can range from mild to life-threatening asthma attacks, where breathing becomes extremely labored. While there’s no cure, asthma can be well-controlled with inhalers (like bronchodilators for quick relief and corticosteroids to reduce inflammation) and by avoiding triggers. Early diagnosis (through lung function tests like spirometry) and proper treatment help prevent long-term lung damage. Untreated asthma may limit daily activities, but with management, most people live active, healthy lives.","Albuterol, Fluticasone, Montelukast, Budesonide, Salmeterol","Short-Acting Beta Agonists (SABA) ,
+Anticholinergics ,","Pulmonologist, Allergist, General Physician","Spirometry (With bronchodilator reversibility test) ,
+Peak Expiratory Flow (PEF) Monitoring ,
+Fractional Exhaled Nitric Oxide (FeNO) , Complete Blood Count (CBC) 
+Allergy Testing (Skin prick/IgE blood tests) , Chest X-ray"
+Gastroesophageal Reflux Disease (GERD),"Acidity ,  chest burning ","A digestive disorder where stomach acid irritates the esophagus. Gastroesophageal Reflux Disease (GERD) is a chronic digestive disorder where stomach acid frequently flows back into the esophagus (the tube connecting your mouth to your stomach). This backward flow, called acid reflux, irritates the esophageal lining, causing heartburn (a burning chest pain), regurgitation of sour liquid/food, difficulty swallowing, and a chronic cough or hoarseness. While occasional reflux is normal, GERD occurs when symptoms happen more than twice a week or lead to complications. Common triggers include spicy/fatty foods, caffeine, smoking, obesity, or lying down after meals. Over time, untreated GERD can damage the esophagus, leading to ulcers, strictures (narrowing), or even precancerous changes (Barrett’s esophagus). Treatment focuses on lifestyle changes (weight loss, smaller meals, avoiding triggers) and medications like antacids, PPIs (proton pump inhibitors), or H2 blockers to reduce acid. Severe cases may require surgery. Ignoring GERD can worsen quality of life, but with proper care, most people manage it effectively.","Omeprazole, Esomeprazole, Ranitidine, Lansoprazole, Pantoprazole","Proton Pump Inhibitors (PPIs) ,
+H2 Receptor Blockers ,  Antacids ,
+Alginates .","Gastroenterologist, General Physician, Dietitian","Upper Endoscopy (EGD) ,
+Esophageal pH Monitoring (24-hour acid exposure test) ,
+Esophageal Manometry ."
+Stroke,Brain hemorrhage,"A medical emergency where blood flow to a part of the brain is interrupted or reduced, preventing brain tissue from getting oxygen and nutrients.  A stroke is a sudden and serious medical condition that occurs when the blood supply to part of the brain is interrupted, either by a blockage (ischemic stroke) or bleeding (hemorrhagic stroke). This disruption prevents brain cells from getting the oxygen and nutrients they need, causing them to begin dying within minutes. Common symptoms include sudden numbness or weakness in the face, arm, or leg (especially on one side of the body), confusion, trouble speaking or understanding speech, vision problems, dizziness, loss of balance, or a severe headache with no known cause. Strokes can lead to permanent brain damage, disability, or even death if not treated immediately. Risk factors include high blood pressure, smoking, diabetes, high cholesterol, and an unhealthy lifestyle. Prompt medical attention is crucial, as treatments like clot-busting drugs or surgery can significantly improve outcomes. Recovery often involves rehabilitation, such as physical, occupational, or speech therapy, to regain lost functions. Preventing strokes through healthy habits, regular check-ups, and managing chronic conditions is essential for long-term health.","Aspirin, Clopidogrel, Warfarin, Atorvastatin, Tissue Plasminogen Activator (tPA)","For Ischemic Stroke:
+Thrombolytics ,
+Antiplatelets , Anticoagulants ,
+For Hemorrhagic Stroke:
+Antihypertensives ,
+Osmotic Diuretics ,
+Supportive/Symptomatic:
+Statins , 
+Neuroprotectants .","Neurologist, Emergency Medicine Specialist, Rehabilitation Specialist","CT Scan (Non-contrast) , MRI (DWI sequence) ,
+CT Angiography (CTA) , Carotid Doppler Ultrasound , Complete Blood Count (CBC) , "

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Doctor - Patient Records</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+table th, table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background: #2c3e50;
+    color: white;
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+button, a.button {
+    background: #27ae60;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover, a.button:hover {
+    background: #219150;
+}
+.header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+.top-right {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            text-align: right;
+        }
+.top-right h1 {
+            margin: 0 0 10px 0;
+            font-size: 18px;
+            color: #ecf0f1;
+        }
+@media (max-width: 600px) {
+            .top-right {
+                position: static;
+                text-align: center;
+                margin-top: 10px;
+            }
+.button-group {
+            display: flex;
+            gap: 10px;
+            justify-content: flex-end;
+            flex-wrap: wrap;
+        }
+
+.button-group a {
+            background: #27ae60;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 14px;
+            transition: background 0.3s;
+        }
+
+.button-group a:hover {
+            background: #219150;
+        }
+ .button-group {
+                justify-content: center;
+            }
+
+</style>
+
+</head>
+<body class="bg-light">
+  <div class="header">
+        <h2>Clinical AI Decision Support System</h2>
+
+        <div class="top-right">
+            <h1>Welcome to the Clinical AI System</h1>
+            <div class="button-group">
+                <a href="{{ url_for('home') }}"style="background:#3498db; color:white; padding:5px 10px; border-radius:4px; text-decoration:none;">Home</a>
+                <a href="{{ url_for('about') }}"style="background:#3498db; color:white; padding:5px 10px; border-radius:4px; text-decoration:none;">About</a>
+                <a href="{{ url_for('features') }}"style="background:#3498db; color:white; padding:5px 10px; border-radius:4px; text-decoration:none;">Features</a>
+                <a href="{{ url_for('contact') }}"style="background:#3498db; color:white; padding:5px 10px; border-radius:4px; text-decoration:none;">Contact</a>
+            </div>
+        </div>
+    </div>
+  <div class="container mt-5">
+    <h2 class="mb-4">Doctor - Patient Records</h2>
+    <table class="table table-bordered bg-white shadow">
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Gender</th>
+          <th>Note</th>
+          <th>Disease Name</th>
+          <th>Medicine Name</th>
+          <th>Medicine Group</th>
+          <th>Pathology Test</th>
+          <th>Edit</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for record in records %}
+        <tr>
+    <td>{{ record.id }}</td>
+    <td>{{ record.patient_name }}</td>
+    <td>{{ record.age }}</td>
+    <td>{{ record.gender }}</td>
+    <td>{{ record.clinical_note }}</td>
+    <td>{{ record.disease_prediction }}</td>
+    <td>{{ record.medicine_group }}</td>
+    <td>{{ record.medicines }}</td>
+    <td>{{ record.pathology_test }}</td>
+    <td>
+        <a href="{{ url_for('edit_patient', id=record.id) }}"style="background:#3498db; color:white; padding:5px 10px; border-radius:4px; text-decoration:none;">Edit</a>
+         </td>
+    <td>
+        <a href="{{ url_for('predict_patient', id=record.id) }}" style="background:#3498db; color:white; padding:5px 10px; border-radius:4px; text-decoration:none;">Predict</a>
+         </td>
+     
+         </tr>
+
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

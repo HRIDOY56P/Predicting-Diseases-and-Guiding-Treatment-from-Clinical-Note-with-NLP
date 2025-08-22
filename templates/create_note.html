@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Create Medical Note</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background:#f5f7fb; font-family:Inter,system-ui,Arial,sans-serif; }
+    .card { box-shadow:0 6px 18px rgba(20,30,60,0.08); }
+    .section-title { font-size:1.05rem; font-weight:600; margin-top:1rem; color:#223; }
+    .muted { font-size:0.9rem; color:#666; }
+    .btn-download { background:linear-gradient(90deg,#0d6efd,#00bcd4); color:#fff; }
+    .required { color:#d00; }
+    .form-check-label { white-space:normal; }
+  </style>
+</head>
+<body>
+<div class="container py-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h3 class="mb-0">Create Medical Note — 55 Questions</h3>
+    <a href="/" class="btn btn-outline-secondary">Back Home</a>
+  </div>
+
+  <div class="card p-4">
+    <form method="post" action="/create_note">
+      <!-- Q1 -->
+      <div class="mb-3">
+        <label class="form-label section-title">1. What is your age? <span class="required">*</span></label>
+        <input type="number" name="q1" class="form-control" min="0" placeholder="Enter numeric age (years)" required>
+        <div class="muted mt-1">Enter numeric value only (e.g., 45).</div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="mb-3">
+        <label class="form-label section-title">2. What is your gender?</label>
+        <select class="form-select" name="q2">
+          <option value="">-- Select --</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other / Prefer not to say</option>
+        </select>
+      </div>
+
+      <!-- Q3 Symptoms multiple -->
+      <div class="mb-3">
+        <label class="form-label section-title">3. What symptoms are you currently experiencing? (select all that apply)</label>
+        <div class="row">
+          <div class="col-sm-6">
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Fever"><label class="form-check-label">Fever</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Cough"><label class="form-check-label">Cough</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Shortness of breath"><label class="form-check-label">Shortness of breath</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Chest pain"><label class="form-check-label">Chest pain</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Fatigue / Weakness"><label class="form-check-label">Fatigue / Weakness</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Headache"><label class="form-check-label">Headache</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Sore throat"><label class="form-check-label">Sore throat</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Runny or blocked nose"><label class="form-check-label">Runny or blocked nose</label></div>
+          </div>
+          <div class="col-sm-6">
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Muscle pain"><label class="form-check-label">Muscle pain</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Joint pain"><label class="form-check-label">Joint pain</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Abdominal pain"><label class="form-check-label">Abdominal pain</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Nausea"><label class="form-check-label">Nausea</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Vomiting"><label class="form-check-label">Vomiting</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Diarrhea"><label class="form-check-label">Diarrhea</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Constipation"><label class="form-check-label">Constipation</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Rash"><label class="form-check-label">Rash</label></div>
+          </div>
+          <div class="col-12 mt-2">
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Swelling"><label class="form-check-label">Swelling</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Dizziness"><label class="form-check-label">Dizziness</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Loss of appetite"><label class="form-check-label">Loss of appetite</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Loss of smell or taste"><label class="form-check-label">Loss of smell or taste</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Difficulty urinating"><label class="form-check-label">Difficulty urinating</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Vision changes"><label class="form-check-label">Vision changes</label></div>
+            <div class="form-check"><input class="form-check-input" name="q3" type="checkbox" value="Hearing changes"><label class="form-check-label">Hearing changes</label></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="mb-3">
+        <label class="form-label section-title">4. When did these symptoms start?</label>
+        <select class="form-select" name="q4">
+          <option value="">-- Select --</option>
+          <option>Less than 24 hours ago</option>
+          <option>1–3 days ago</option>
+          <option>4–7 days ago</option>
+          <option>1–2 weeks ago</option>
+          <option>2–4 weeks ago</option>
+          <option>More than a month ago</option>
+        </select>
+      </div>
+
+      <!-- Q5 -->
+      <div class="mb-3">
+        <label class="form-label section-title">5. Are the symptoms constant or do they come and go?</label>
+        <select class="form-select" name="q5">
+          <option value="">-- Select --</option>
+          <option>Constant</option>
+          <option>Come and go / Intermittent</option>
+        </select>
+      </div>
+
+      <!-- Q6 -->
+      <div class="mb-3">
+        <label class="form-label section-title">6. What makes the symptoms better or worse? (select all that apply)</label>
+        <div class="form-check"><input class="form-check-input" name="q6" type="checkbox" value="Rest improves it"><label class="form-check-label">Rest improves it</label></div>
+        <div class="form-check"><input class="form-check-input" name="q6" type="checkbox" value="Movement worsens it"><label class="form-check-label">Movement worsens it</label></div>
+        <div class="form-check"><input class="form-check-input" name="q6" type="checkbox" value="Heat improves it"><label class="form-check-label">Heat improves it</label></div>
+        <div class="form-check"><input class="form-check-input" name="q6" type="checkbox" value="Cold improves it"><label class="form-check-label">Cold improves it</label></div>
+        <div class="form-check"><input class="form-check-input" name="q6" type="checkbox" value="Eating worsens it"><label class="form-check-label">Eating worsens it</label></div>
+        <div class="form-check"><input class="form-check-input" name="q6" type="checkbox" value="Eating improves it"><label class="form-check-label">Eating improves it</label></div>
+        <div class="form-check"><input class="form-check-input" name="q6" type="checkbox" value="Lying down worsens it"><label class="form-check-label">Lying down worsens it</label></div>
+        <div class="form-check"><input class="form-check-input" name="q6" type="checkbox" value="Sitting up improves it"><label class="form-check-label">Sitting up improves it</label></div>
+        <div class="form-check"><input class="form-check-input" name="q6" type="checkbox" value="No noticeable change"><label class="form-check-label">No noticeable change</label></div>
+      </div>
+
+      <!-- Q7 -->
+      <div class="mb-3">
+        <label class="form-label section-title">7. Are the symptoms associated with specific actions, times of day, or meals?</label>
+        <select class="form-select" name="q7">
+          <option value="">-- Select --</option>
+          <option>Morning only</option>
+          <option>Evening only</option>
+          <option>After meals</option>
+          <option>Before meals</option>
+          <option>During exercise</option>
+          <option>At rest</option>
+          <option>No specific pattern</option>
+        </select>
+      </div>
+
+      <!-- Q8 -->
+      <div class="mb-3">
+        <label class="form-label section-title">8. Do you have any past medical conditions? (select all that apply)</label>
+        <div class="form-check"><input class="form-check-input" name="q8" type="checkbox" value="None"><label class="form-check-label">None</label></div>
+        <div class="form-check"><input class="form-check-input" name="q8" type="checkbox" value="Asthma"><label class="form-check-label">Asthma</label></div>
+        <div class="form-check"><input class="form-check-input" name="q8" type="checkbox" value="Diabetes"><label class="form-check-label">Diabetes</label></div>
+        <div class="form-check"><input class="form-check-input" name="q8" type="checkbox" value="Hypertension (high blood pressure)"><label class="form-check-label">Hypertension</label></div>
+        <div class="form-check"><input class="form-check-input" name="q8" type="checkbox" value="Heart disease"><label class="form-check-label">Heart disease</label></div>
+        <div class="form-check"><input class="form-check-input" name="q8" type="checkbox" value="Chronic kidney disease"><label class="form-check-label">Chronic kidney disease</label></div>
+        <div class="form-check"><input class="form-check-input" name="q8" type="checkbox" value="Chronic lung disease"><label class="form-check-label">Chronic lung disease</label></div>
+        <div class="form-check"><input class="form-check-input" name="q8" type="checkbox" value="Liver disease"><label class="form-check-label">Liver disease</label></div>
+        <div class="form-check"><input class="form-check-input" name="q8" type="checkbox" value="Cancer"><label class="form-check-label">Cancer</label></div>
+        <div class="form-check"><input class="form-check-input" name="q8" type="checkbox" value="Depression / Anxiety"><label class="form-check-label">Depression / Anxiety</label></div>
+        <div class="form-check"><input class="form-check-input" name="q8" type="checkbox" value="Thyroid disorder"><label class="form-check-label">Thyroid disorder</label></div>
+        <div class="form-check"><input class="form-check-input" name="q8" type="checkbox" value="Other chronic illness"><label class="form-check-label">Other chronic illness</label></div>
+      </div>
+
+      <!-- Q9 -->
+      <div class="mb-3">
+        <label class="form-label section-title">9. Do you have any history of surgeries?</label>
+        <select class="form-select" name="q9">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Appendectomy</option>
+          <option>Gallbladder removal</option>
+          <option>C-section</option>
+          <option>Heart surgery</option>
+          <option>Orthopedic surgery (bone/joint)</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <!-- Q10 -->
+      <div class="mb-3">
+        <label class="form-label section-title">10. Do you take any regular medications? (select all that apply)</label>
+        <div class="form-check"><input class="form-check-input" name="q10" type="checkbox" value="No"><label class="form-check-label">No</label></div>
+        <div class="form-check"><input class="form-check-input" name="q10" type="checkbox" value="Inhaler"><label class="form-check-label">Inhaler</label></div>
+        <div class="form-check"><input class="form-check-input" name="q10" type="checkbox" value="Blood pressure medicine"><label class="form-check-label">Blood pressure medicine</label></div>
+        <div class="form-check"><input class="form-check-input" name="q10" type="checkbox" value="Diabetes medicine"><label class="form-check-label">Diabetes medicine</label></div>
+        <div class="form-check"><input class="form-check-input" name="q10" type="checkbox" value="Thyroid medicine"><label class="form-check-label">Thyroid medicine</label></div>
+        <div class="form-check"><input class="form-check-input" name="q10" type="checkbox" value="Antidepressant / anxiety medicine"><label class="form-check-label">Antidepressant / anxiety medicine</label></div>
+        <div class="form-check"><input class="form-check-input" name="q10" type="checkbox" value="Pain medicine"><label class="form-check-label">Pain medicine</label></div>
+        <div class="form-check"><input class="form-check-input" name="q10" type="checkbox" value="Other"><label class="form-check-label">Other</label></div>
+      </div>
+
+      <!-- Q11 -->
+      <div class="mb-3">
+        <label class="form-label section-title">11. Are you allergic to any medications?</label>
+        <div class="form-check"><input class="form-check-input" name="q11" type="radio" value="No"><label class="form-check-label">No</label></div>
+        <div class="form-check"><input class="form-check-input" name="q11" type="radio" value="Penicillin"><label class="form-check-label">Penicillin</label></div>
+        <div class="form-check"><input class="form-check-input" name="q11" type="radio" value="Sulfa drugs"><label class="form-check-label">Sulfa drugs</label></div>
+        <div class="form-check"><input class="form-check-input" name="q11" type="radio" value="Aspirin / NSAIDs"><label class="form-check-label">Aspirin / NSAIDs</label></div>
+        <div class="form-check"><input class="form-check-input" name="q11" type="radio" value="Other"><label class="form-check-label">Other</label></div>
+      </div>
+
+      <!-- Q12 -->
+      <div class="mb-3">
+        <label class="form-label section-title">12. Does anyone in your family have chronic diseases? (select all that apply)</label>
+        <div class="form-check"><input class="form-check-input" name="q12" type="checkbox" value="No"><label class="form-check-label">No</label></div>
+        <div class="form-check"><input class="form-check-input" name="q12" type="checkbox" value="Diabetes"><label class="form-check-label">Diabetes</label></div>
+        <div class="form-check"><input class="form-check-input" name="q12" type="checkbox" value="Heart disease"><label class="form-check-label">Heart disease</label></div>
+        <div class="form-check"><input class="form-check-input" name="q12" type="checkbox" value="Cancer"><label class="form-check-label">Cancer</label></div>
+        <div class="form-check"><input class="form-check-input" name="q12" type="checkbox" value="Hypertension"><label class="form-check-label">Hypertension</label></div>
+        <div class="form-check"><input class="form-check-input" name="q12" type="checkbox" value="Asthma / Allergies"><label class="form-check-label">Asthma / Allergies</label></div>
+        <div class="form-check"><input class="form-check-input" name="q12" type="checkbox" value="Other"><label class="form-check-label">Other</label></div>
+      </div>
+
+      <!-- Q13 -->
+      <div class="mb-3">
+        <label class="form-label section-title">13. Do you smoke or have you ever smoked?</label>
+        <select class="form-select" name="q13">
+          <option value="">-- Select --</option>
+          <option>Never smoked</option>
+          <option>Former smoker</option>
+          <option>Current smoker</option>
+        </select>
+      </div>
+
+      <!-- Q14 -->
+      <div class="mb-3">
+        <label class="form-label section-title">14. Do you consume alcohol?</label>
+        <select class="form-select" name="q14">
+          <option value="">-- Select --</option>
+          <option>Never</option>
+          <option>Occasionally (less than once a month)</option>
+          <option>1–3 times a month</option>
+          <option>1–3 times a week</option>
+          <option>Daily</option>
+        </select>
+      </div>
+
+      <!-- Q15 -->
+      <div class="mb-3">
+        <label class="form-label section-title">15. Do you use any recreational drugs?</label>
+        <select class="form-select" name="q15">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — occasionally</option>
+          <option>Yes — regularly</option>
+        </select>
+      </div>
+
+      <!-- Q16 -->
+      <div class="mb-3">
+        <label class="form-label section-title">16. What is your occupation?</label>
+        <select class="form-select" name="q16">
+          <option value="">-- Select --</option>
+          <option>Student</option>
+          <option>Office/Desk job</option>
+          <option>Manual labor / Physical work</option>
+          <option>Healthcare worker</option>
+          <option>Teacher</option>
+          <option>Self-employed</option>
+          <option>Retired</option>
+          <option>Unemployed</option>
+        </select>
+      </div>
+
+      <!-- Q17 -->
+      <div class="mb-3">
+        <label class="form-label section-title">17. How often do you exercise?</label>
+        <select class="form-select" name="q17">
+          <option value="">-- Select --</option>
+          <option>Never</option>
+          <option>Occasionally (1–2 times a month)</option>
+          <option>1–2 times a week</option>
+          <option>3–5 times a week</option>
+          <option>Daily</option>
+        </select>
+      </div>
+
+      <!-- Q18 -->
+      <div class="mb-3">
+        <label class="form-label section-title">18. Describe your typical diet.</label>
+        <select class="form-select" name="q18">
+          <option value="">-- Select --</option>
+          <option>Balanced (fruits, vegetables, grains, protein)</option>
+          <option>Mostly vegetarian</option>
+          <option>Mostly non-vegetarian</option>
+          <option>High in processed foods / fast food</option>
+          <option>High sugar</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <!-- Q19 -->
+      <div class="mb-3">
+        <label class="form-label section-title">19. How much water do you drink daily?</label>
+        <select class="form-select" name="q19">
+          <option value="">-- Select --</option>
+          <option>Less than 1 liter</option>
+          <option>1–2 liters</option>
+          <option>2–3 liters</option>
+          <option>More than 3 liters</option>
+        </select>
+      </div>
+
+      <!-- Q20 -->
+      <div class="mb-3">
+        <label class="form-label section-title">20. How is your sleep pattern? (select all that apply)</label>
+        <div class="form-check"><input class="form-check-input" name="q20" type="checkbox" value="Normal (7–9 hours, restful)"><label class="form-check-label">Normal (7–9 hours, restful)</label></div>
+        <div class="form-check"><input class="form-check-input" name="q20" type="checkbox" value="Less than 6 hours / poor quality"><label class="form-check-label">Less than 6 hours / poor quality</label></div>
+        <div class="form-check"><input class="form-check-input" name="q20" type="checkbox" value="More than 9 hours"><label class="form-check-label">More than 9 hours</label></div>
+        <div class="form-check"><input class="form-check-input" name="q20" type="checkbox" value="Difficulty falling asleep"><label class="form-check-label">Difficulty falling asleep</label></div>
+        <div class="form-check"><input class="form-check-input" name="q20" type="checkbox" value="Waking up frequently"><label class="form-check-label">Waking up frequently</label></div>
+      </div>
+
+      <!-- Q21 -->
+      <div class="mb-3">
+        <label class="form-label section-title">21. Do you have fever, fatigue, or weight loss? (select all that apply)</label>
+        <div class="form-check"><input class="form-check-input" name="q21" type="checkbox" value="Fever"><label class="form-check-label">Fever</label></div>
+        <div class="form-check"><input class="form-check-input" name="q21" type="checkbox" value="Fatigue"><label class="form-check-label">Fatigue</label></div>
+        <div class="form-check"><input class="form-check-input" name="q21" type="checkbox" value="Weight loss"><label class="form-check-label">Weight loss</label></div>
+        <div class="form-check"><input class="form-check-input" name="q21" type="checkbox" value="None"><label class="form-check-label">None</label></div>
+      </div>
+
+      <!-- Q22 -->
+      <div class="mb-3">
+        <label class="form-label section-title">22. Any gastrointestinal issues like nausea, vomiting, diarrhea?</label>
+        <div class="form-check"><input class="form-check-input" name="q22" type="checkbox" value="Nausea"><label class="form-check-label">Nausea</label></div>
+        <div class="form-check"><input class="form-check-input" name="q22" type="checkbox" value="Vomiting"><label class="form-check-label">Vomiting</label></div>
+        <div class="form-check"><input class="form-check-input" name="q22" type="checkbox" value="Diarrhea"><label class="form-check-label">Diarrhea</label></div>
+        <div class="form-check"><input class="form-check-input" name="q22" type="checkbox" value="None"><label class="form-check-label">None</label></div>
+      </div>
+
+      <!-- Q23 -->
+      <div class="mb-3">
+        <label class="form-label section-title">23. Do you have chest pain, palpitations, or shortness of breath?</label>
+        <div class="form-check"><input class="form-check-input" name="q23" type="checkbox" value="Chest pain"><label class="form-check-label">Chest pain</label></div>
+        <div class="form-check"><input class="form-check-input" name="q23" type="checkbox" value="Palpitations"><label class="form-check-label">Palpitations</label></div>
+        <div class="form-check"><input class="form-check-input" name="q23" type="checkbox" value="Shortness of breath"><label class="form-check-label">Shortness of breath</label></div>
+        <div class="form-check"><input class="form-check-input" name="q23" type="checkbox" value="None"><label class="form-check-label">None</label></div>
+      </div>
+
+      <!-- Q24 -->
+      <div class="mb-3">
+        <label class="form-label section-title">24. Any issues with urination or bowel movements?</label>
+        <div class="form-check"><input class="form-check-input" name="q24" type="checkbox" value="Pain during urination"><label class="form-check-label">Pain during urination</label></div>
+        <div class="form-check"><input class="form-check-input" name="q24" type="checkbox" value="Frequent urination"><label class="form-check-label">Frequent urination</label></div>
+        <div class="form-check"><input class="form-check-input" name="q24" type="checkbox" value="Blood in urine"><label class="form-check-label">Blood in urine</label></div>
+        <div class="form-check"><input class="form-check-input" name="q24" type="checkbox" value="Constipation"><label class="form-check-label">Constipation</label></div>
+        <div class="form-check"><input class="form-check-input" name="q24" type="checkbox" value="Diarrhea"><label class="form-check-label">Diarrhea</label></div>
+        <div class="form-check"><input class="form-check-input" name="q24" type="checkbox" value="None"><label class="form-check-label">None</label></div>
+      </div>
+
+      <!-- Q25 -->
+      <div class="mb-3">
+        <label class="form-label section-title">25. Have you measured your blood pressure, temperature, or pulse recently?</label>
+        <select class="form-select" name="q25">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — Normal</option>
+          <option>Yes — High</option>
+          <option>Yes — Low</option>
+        </select>
+      </div>
+
+      <!-- Q26 -->
+      <div class="mb-3">
+        <label class="form-label section-title">26. Any visible signs like swelling, rashes, or bruising?</label>
+        <div class="form-check"><input class="form-check-input" name="q26" type="checkbox" value="Swelling"><label class="form-check-label">Swelling</label></div>
+        <div class="form-check"><input class="form-check-input" name="q26" type="checkbox" value="Rash"><label class="form-check-label">Rash</label></div>
+        <div class="form-check"><input class="form-check-input" name="q26" type="checkbox" value="Bruising"><label class="form-check-label">Bruising</label></div>
+        <div class="form-check"><input class="form-check-input" name="q26" type="checkbox" value="None"><label class="form-check-label">None</label></div>
+      </div>
+
+      <!-- Q27 -->
+      <div class="mb-3">
+        <label class="form-label section-title">27. Have you felt unusually sad, anxious, or stressed recently?</label>
+        <select class="form-select" name="q27">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — occasionally</option>
+          <option>Yes — frequently</option>
+        </select>
+      </div>
+
+      <!-- Q28 -->
+      <div class="mb-3">
+        <label class="form-label section-title">28. Have you had changes in mood, energy, or behavior?</label>
+        <select class="form-select" name="q28">
+          <option value="">-- Select --</option>
+          <option>No change</option>
+          <option>Mood change</option>
+          <option>Low energy</option>
+          <option>Behavior change</option>
+        </select>
+      </div>
+
+      <!-- Q29 -->
+      <div class="mb-3">
+        <label class="form-label section-title">29. Are you experiencing any difficulty concentrating or sleeping?</label>
+        <select class="form-select" name="q29">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Difficulty concentrating</option>
+          <option>Difficulty sleeping</option>
+          <option>Both</option>
+        </select>
+      </div>
+
+      <!-- Q30 -->
+      <div class="mb-3">
+        <label class="form-label section-title">30. Have you had thoughts of harming yourself or others?</label>
+        <select class="form-select" name="q30">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — self-harm thoughts</option>
+          <option>Yes — harming others thoughts</option>
+        </select>
+      </div>
+
+      <!-- Q31 -->
+      <div class="mb-3">
+        <label class="form-label section-title">31. When was your last menstrual period?</label>
+        <select class="form-select" name="q31">
+          <option value="">-- Select --</option>
+          <option>Less than 1 week ago</option>
+          <option>1–2 weeks ago</option>
+          <option>3–4 weeks ago</option>
+          <option>More than a month ago</option>
+          <option>Not applicable</option>
+        </select>
+      </div>
+
+      <!-- Q32 -->
+      <div class="mb-3">
+        <label class="form-label section-title">32. Are your menstrual cycles regular?</label>
+        <select class="form-select" name="q32">
+          <option value="">-- Select --</option>
+          <option>Yes</option>
+          <option>No</option>
+          <option>Not applicable</option>
+        </select>
+      </div>
+
+      <!-- Q33 -->
+      <div class="mb-3">
+        <label class="form-label section-title">33. Are you pregnant or planning to become pregnant?</label>
+        <select class="form-select" name="q33">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — pregnant</option>
+          <option>Yes — planning pregnancy</option>
+          <option>Not applicable</option>
+        </select>
+      </div>
+
+      <!-- Q34 -->
+      <div class="mb-3">
+        <label class="form-label section-title">34. Are you using any form of contraception?</label>
+        <div class="form-check"><input class="form-check-input" name="q34" type="checkbox" value="No"><label class="form-check-label">No</label></div>
+        <div class="form-check"><input class="form-check-input" name="q34" type="checkbox" value="Oral contraceptive pills"><label class="form-check-label">Oral contraceptive pills</label></div>
+        <div class="form-check"><input class="form-check-input" name="q34" type="checkbox" value="IUD"><label class="form-check-label">IUD</label></div>
+        <div class="form-check"><input class="form-check-input" name="q34" type="checkbox" value="Condoms"><label class="form-check-label">Condoms</label></div>
+        <div class="form-check"><input class="form-check-input" name="q34" type="checkbox" value="Implant"><label class="form-check-label">Implant</label></div>
+        <div class="form-check"><input class="form-check-input" name="q34" type="checkbox" value="Other"><label class="form-check-label">Other</label></div>
+        <div class="form-check"><input class="form-check-input" name="q34" type="checkbox" value="Not applicable"><label class="form-check-label">Not applicable</label></div>
+      </div>
+
+      <!-- Q35 -->
+      <div class="mb-3">
+        <label class="form-label section-title">35. Have you experienced any gynecological issues?</label>
+        <select class="form-select" name="q35">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Irregular periods</option>
+          <option>Pelvic pain</option>
+          <option>Abnormal discharge</option>
+          <option>Other</option>
+          <option>Not applicable</option>
+        </select>
+      </div>
+
+      <!-- Q36 -->
+      <div class="mb-3">
+        <label class="form-label section-title">36. Was the child born full-term or premature?</label>
+        <select class="form-select" name="q36">
+          <option value="">-- Select --</option>
+          <option>Full-term</option>
+          <option>Premature</option>
+          <option>Not applicable</option>
+        </select>
+      </div>
+
+      <!-- Q37 -->
+      <div class="mb-3">
+        <label class="form-label section-title">37. Has the child received all vaccinations?</label>
+        <select class="form-select" name="q37">
+          <option value="">-- Select --</option>
+          <option>Yes</option>
+          <option>No</option>
+          <option>Not applicable</option>
+        </select>
+      </div>
+
+      <!-- Q38 -->
+      <div class="mb-3">
+        <label class="form-label section-title">38. Is the child meeting developmental milestones?</label>
+        <select class="form-select" name="q38">
+          <option value="">-- Select --</option>
+          <option>Yes</option>
+          <option>No</option>
+          <option>Not applicable</option>
+        </select>
+      </div>
+
+      <!-- Q39 -->
+      <div class="mb-3">
+        <label class="form-label section-title">39. Any recent behavioral changes or school performance issues?</label>
+        <select class="form-select" name="q39">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — behavioral change</option>
+          <option>Yes — school performance issue</option>
+          <option>Not applicable</option>
+        </select>
+      </div>
+
+      <!-- Q40 -->
+      <div class="mb-3">
+        <label class="form-label section-title">40. Do you have any food allergies?</label>
+        <select class="form-select" name="q40">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — peanuts</option>
+          <option>Yes — seafood</option>
+          <option>Yes — dairy</option>
+          <option>Yes — other</option>
+        </select>
+      </div>
+
+      <!-- Q41 -->
+      <div class="mb-3">
+        <label class="form-label section-title">41. Have you ever had a severe allergic reaction?</label>
+        <select class="form-select" name="q41">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — mild reaction</option>
+          <option>Yes — severe anaphylaxis</option>
+        </select>
+      </div>
+
+      <!-- Q42 -->
+      <div class="mb-3">
+        <label class="form-label section-title">42. Do you have any known immune deficiencies or autoimmune diseases?</label>
+        <select class="form-select" name="q42">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — immune deficiency</option>
+          <option>Yes — autoimmune disease</option>
+        </select>
+      </div>
+
+      <!-- Q43 -->
+      <div class="mb-3">
+        <label class="form-label section-title">43. Do you have joint pain or stiffness?</label>
+        <select class="form-select" name="q43">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — occasional</option>
+          <option>Yes — persistent</option>
+        </select>
+      </div>
+
+      <!-- Q44 -->
+      <div class="mb-3">
+        <label class="form-label section-title">44. Do you experience back pain or neck pain?</label>
+        <select class="form-select" name="q44">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — back pain</option>
+          <option>Yes — neck pain</option>
+          <option>Yes — both</option>
+        </select>
+      </div>
+
+      <!-- Q45 -->
+      <div class="mb-3">
+        <label class="form-label section-title">45. Any recent trauma or injury?</label>
+        <select class="form-select" name="q45">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — minor injury</option>
+          <option>Yes — major injury</option>
+        </select>
+      </div>
+
+      <!-- Q46 -->
+      <div class="mb-3">
+        <label class="form-label section-title">46. Have you experienced changes in vision or hearing?</label>
+        <select class="form-select" name="q46">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — vision change</option>
+          <option>Yes — hearing change</option>
+          <option>Yes — both</option>
+        </select>
+      </div>
+
+      <!-- Q47 -->
+      <div class="mb-3">
+        <label class="form-label section-title">47. Any numbness, tingling, or weakness in limbs?</label>
+        <select class="form-select" name="q47">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — numbness</option>
+          <option>Yes — tingling</option>
+          <option>Yes — weakness</option>
+          <option>Yes — combination</option>
+        </select>
+      </div>
+
+      <!-- Q48 -->
+      <div class="mb-3">
+        <label class="form-label section-title">48. Any history of seizures or fainting?</label>
+        <select class="form-select" name="q48">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — seizures</option>
+          <option>Yes — fainting</option>
+          <option>Yes — both</option>
+        </select>
+      </div>
+
+      <!-- Q49 -->
+      <div class="mb-3">
+        <label class="form-label section-title">49. Have you traveled outside the country recently?</label>
+        <select class="form-select" name="q49">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — within last month</option>
+          <option>Yes — within last 6 months</option>
+        </select>
+      </div>
+
+      <!-- Q50 -->
+      <div class="mb-3">
+        <label class="form-label section-title">50. Have you been in contact with anyone who is sick?</label>
+        <select class="form-select" name="q50">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — family member</option>
+          <option>Yes — coworker</option>
+          <option>Yes — other</option>
+        </select>
+      </div>
+
+      <!-- Q51 -->
+      <div class="mb-3">
+        <label class="form-label section-title">51. Any exposure to chemicals, dust, or hazardous materials?</label>
+        <select class="form-select" name="q51">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — occasionally</option>
+          <option>Yes — frequently</option>
+        </select>
+      </div>
+
+      <!-- Q52 -->
+      <div class="mb-3">
+        <label class="form-label section-title">52. Have you undergone any recent lab tests, imaging, or scans?</label>
+        <div class="form-check"><input class="form-check-input" name="q52" type="checkbox" value="No"><label class="form-check-label">No</label></div>
+        <div class="form-check"><input class="form-check-input" name="q52" type="checkbox" value="Yes — blood tests"><label class="form-check-label">Yes — blood tests</label></div>
+        <div class="form-check"><input class="form-check-input" name="q52" type="checkbox" value="Yes — X-ray / CT scan"><label class="form-check-label">Yes — X-ray / CT scan</label></div>
+        <div class="form-check"><input class="form-check-input" name="q52" type="checkbox" value="Yes — ultrasound"><label class="form-check-label">Yes — ultrasound</label></div>
+        <div class="form-check"><input class="form-check-input" name="q52" type="checkbox" value="Yes — other"><label class="form-check-label">Yes — other</label></div>
+      </div>
+
+      <!-- Q53 -->
+      <div class="mb-3">
+        <label class="form-label section-title">53. Have you been hospitalized in the past year?</label>
+        <select class="form-select" name="q53">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — less than a week</option>
+          <option>Yes — more than a week</option>
+        </select>
+      </div>
+
+      <!-- Q54 -->
+      <div class="mb-3">
+        <label class="form-label section-title">54. What is your main concern or what would you like to achieve from this visit?</label>
+        <select class="form-select" name="q54">
+          <option value="">-- Select --</option>
+          <option>Diagnosis of symptoms</option>
+          <option>Advice on treatment</option>
+          <option>Prescription renewal</option>
+          <option>Specialist referral</option>
+          <option>Follow-up check</option>
+        </select>
+      </div>
+
+      <!-- Q55 -->
+      <div class="mb-3">
+        <label class="form-label section-title">55. Have you seen any other doctors for this condition?</label>
+        <select class="form-select" name="q55">
+          <option value="">-- Select --</option>
+          <option>No</option>
+          <option>Yes — general physician</option>
+          <option>Yes — specialist</option>
+          <option>Yes — multiple doctors</option>
+        </select>
+      </div>
+
+      <!-- Optional free text for extra details -->
+      <div class="mb-3">
+        <label class="form-label section-title">Optional: Additional details (free text)</label>
+        <textarea class="form-control" name="additional" rows="3" placeholder="Any extra notes or vital values (e.g., temperature, BP, O2sat)"></textarea>
+      </div>
+
+      <div class="d-flex gap-2">
+        <button type="submit" class="btn btn-primary">Generate Medical Note</button>
+        <button type="submit" name="download" value="1" class="btn btn-download">Download Note (TXT)</button>
+        <a href="/" class="btn btn-outline-secondary ms-auto">Cancel</a>
+      </div>
+    </form>
+  </div>
+
+  <p class="text-muted mt-3">Tip: required field — age. For checkbox groups you may select multiple entries.</p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

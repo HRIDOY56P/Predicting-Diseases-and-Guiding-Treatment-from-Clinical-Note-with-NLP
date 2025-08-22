@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Edit Patient</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <div class="container mt-5">
+    <h2 class="mb-4">Edit Patient Info</h2>
+    <form method="POST">
+      <div class="mb-3">
+        <label class="form-label">Medicine Group</label>
+        <input type="text" name="medicine_group" value="{{ record.medicine_group }}" class="form-control">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Medicines</label>
+        <textarea name="medicines" class="form-control" rows="3">{{ record.medicines }}</textarea>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Pathology Test</label>
+        <textarea name="pathology_test" class="form-control" rows="2">{{ record.pathology_test }}</textarea>
+      </div>
+      <button type="submit" class="btn btn-success">Update</button>
+      <a href="{{ url_for('doctor_page') }}" class="btn btn-secondary">Back</a>
+    </form>
+  </div>
+</body>
+</html>

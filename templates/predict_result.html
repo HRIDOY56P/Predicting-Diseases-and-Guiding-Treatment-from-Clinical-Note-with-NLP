@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result - Clinical AI System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        form label {
+            font-weight: bold;
+        }
+
+        form input[type="text"],
+        form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        form button {
+            background: #27ae60;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        form button:hover {
+            background: #219150;
+        }
+
+        .back-link {
+            display: block;
+            margin-top: 20px;
+            text-align: center;
+            text-decoration: none;
+            color: #2980b9;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Prediction Result for {{ record.patient_name }}</h2>
+
+    <form method="POST">
+        <div class="section">
+            <p><strong>Predicted Diagnosis Code:</strong> {{ prediction }}</p>
+            <p><strong>Full Disease Name:</strong> {{ disease_info.meaningful_name }}</p>
+            <p><strong>Disease Description:</strong> {{ disease_info.description }}</p>
+        </div>
+
+        <div class="section">
+            <label>Medicine Group:</label>
+            <input type="text" name="medicine_group" value="{{ disease_info.medicine_group }}">
+        </div>
+
+        <div class="section">
+            <label>Medicines (comma-separated):</label>
+            <textarea name="medicines" rows="3">{% for med in disease_info.medicines %}{{ med }}{% if not loop.last %}, {% endif %}{% endfor %}</textarea>
+        </div>
+
+        <div class="section">
+            <label>Pathology Test:</label>
+            <input type="text" name="pathology_test" value="{{ disease_info.pathology_test }}">
+        </div>
+
+        <div class="section">
+            <label>Recommended Specialists:</label>
+            <ul>
+                {% for specialist in disease_info.specialists %}
+                <li>{{ specialist }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        
+    </form>
+<form method="POST">
+    <label>Disease Prediction:</label>
+    <input type="text" name="disease_prediction" value="{{ prediction }}" required><br>
+
+    <label>Medicine Group:</label>
+    <input type="text" name="medicine_group" value="{{ disease_info.medicine_group }}" required><br>
+
+    <label>Medicines Name:</label>
+    <input type="text" name="medicines" value="{{ ', '.join(disease_info.medicines) }}" required><br>
+
+    <label>Pathology Test:</label>
+    <input type="text" name="pathology_test" value="{{ disease_info.pathology_test }}" required><br><br>
+
+    <button type="submit">Save Updated Result</button>
+
+    <a class="back-link" href="{{ url_for('doctor_page') }}"><button type="submit">← Back to Doctor Page</button></a>
+    
+</form>
+</div>
+</body>
+</html>

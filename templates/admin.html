@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin - Patient Entry</title>
+
+  <!-- Modern Professional CSS -->
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f6f9;
+      color: #34495e;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      background: white;
+      padding: 40px 30px;
+      border-radius: 10px;
+      box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+      max-width: 600px;
+      width: 100%;
+    }
+
+    h2, h3 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 30px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    textarea {
+      width: 100%;
+      padding: 12px 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    button {
+      background: #27ae60;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-right: 10px;
+      margin-bottom: 10px;
+    }
+
+    button:hover {
+      background: #219150;
+    }
+
+    .alert-success {
+      background: #d4edda;
+      color: #155724;
+      padding: 10px 15px;
+      border-radius: 6px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    pre {
+      background: #f0f0f0;
+      padding: 15px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h2>Admin - Enter Patient History</h2>
+
+    {% if success %}
+      <div class="alert-success">Patient data saved successfully.</div>
+    {% endif %}
+
+    <form method="POST">
+      <input type="hidden" name="action" value="">
+
+      <label>Patient Name:</label>
+      <input type="text" name="patient_name" required>
+
+      <label>Age:</label>
+      <input type="number" name="age" required>
+
+      <label>Gender:</label>
+      <input type="text" name="gender" required>
+
+      <label>Clinical Note:</label>
+      <textarea name="clinical_note" rows="5">{% if completed_text %}{{ completed_text }}{% endif %}</textarea>
+
+      <button type="submit" onclick="this.form.action.value='analyze';">Analyze Note</button>
+      <button type="submit" onclick="this.form.action.value='save';">Save Record</button>
+    </form>
+
+    {% if analysis_result %}
+      <h3>Note Analysis Result</h3>
+      <p>Completion: {{ analysis_result.completion }}%</p>
+
+      <p><strong>Unanswered Questions:</strong></p>
+      <form method="POST">
+        <input type="hidden" name="action" value="add_missing">
+        <input type="hidden" name="original_note" value="{{ analysis_result.original_note }}">
+        {% for q in analysis_result.unanswered %}
+          <label>{{ q }}</label>
+          <input type="text" name="{{ q }}">
+        {% endfor %}
+        <button type="submit">Add Missing Answers</button>
+      </form>
+    {% endif %}
+
+    {% if completed_text %}
+      <h3>Completed Clinical Note</h3>
+      <pre>{{ completed_text }}</pre>
+    {% endif %}
+  </div>
+</body>
+</html>

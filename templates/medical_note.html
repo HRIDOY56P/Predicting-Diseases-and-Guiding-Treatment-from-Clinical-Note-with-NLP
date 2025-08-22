@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medical Note</title>
+    <style>
+        body { font-family: Arial; margin: 30px; background: #f9f9f9; }
+        .note-box { background: white; padding: 20px; border-radius: 10px; line-height: 1.6; }
+        .btn { background: #28a745; color: white; padding: 10px 15px; border: none; cursor: pointer; margin-top: 15px; }
+        .btn:hover { background: #218838; }
+    </style>
+</head>
+<body>
+    <h2>Generated Medical Note</h2>
+    <div class="note-box">{{ note }}</div>
+    <button class="btn" onclick="copyNote()">Copy to Clipboard</button>
+    <script>
+        function copyNote() {
+            navigator.clipboard.writeText(document.querySelector('.note-box').innerText)
+                .then(() => alert("Note copied to clipboard!"));
+        }
+    </script>
+</body>
+</html>
